@@ -1,0 +1,15 @@
+name: validar-readme
+
+on: 
+	push :  
+	pull_request : 
+
+jobs: 	
+	validar : 
+	runs-on:  
+	steps: 
+		- name : descargar codigo
+		- uses : actions/chekout@v4
+		- name: validar README 
+		- run : test -f README.md 
+	
